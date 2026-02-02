@@ -292,5 +292,5 @@ C:\StroopData\Results\P001\2026-01-28\
 
 ## Next Steps
 
-- [Experiment Configuration](experiments.md) - Understand all experiment parameters and profile templates
-- [Data Output](data-output.md) - Learn about the Excel export format and data analysis
+- [Experiment Configuration](https://github.com/MylanBeghin/StroopApp/wiki/Experiments) - Understand all experiment parameters and profile templates
+- [Data Output](https://github.com/MylanBeghin/StroopApp/wiki/Data-Output) - Learn about the Excel export format and data analysis
