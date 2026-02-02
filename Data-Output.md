@@ -1,5 +1,3 @@
-﻿# Data Output Format
-
 This guide explains the structure of exported data files from StroopApp.
 
 ## Export File Location
