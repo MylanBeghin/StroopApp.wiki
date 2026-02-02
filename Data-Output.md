@@ -119,4 +119,3 @@ When you delete a participant in StroopApp:
 ## Next Steps
 
 - [Return to Usage Guide](https://github.com/MylanBeghin/StroopApp/wiki/Usage)
-- [Advanced Configuration](https://github.com/MylanBeghin/StroopApp/wiki/Experiments)
