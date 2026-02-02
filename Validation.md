@@ -87,7 +87,7 @@ Observed variability is consistent with half a refresh cycle on a 60 Hz display,
 ### Comparison with other tools
 
 - **PsychoPy** showed generally shorter mean response times, with occasional outliers and sporadic missing trials.
-- **SuperLab** exhibited higher mean response times and greater sensitivity to operating system differences, with improved performance under Windows 11.
+- **SuperLab** exhibited higher mean response times but lower standard deviation, with improved performance under Windows 11 compared to Windows 7.
 
 ---
 
@@ -96,7 +96,7 @@ Observed variability is consistent with half a refresh cycle on a 60 Hz display,
 ![Response time distributions on Windows 7](../StroopApp/Resources/Images/validation_rt_distributions_win7_win11.png)
 
 
-Response time distributions across software tools under Windows 7 and Windows 11.
+Response time distributions across softwares tools (PP for PsychoPy, SA for StroopApp and SL for SuperLab) under OS 7 (Windows 7) and OS 11 (Windows 11).
 
 ---
 
@@ -104,7 +104,7 @@ Response time distributions across software tools under Windows 7 and Windows 11
 
 ![Mean response times across applications and operating systems](../StroopApp/Resources/Images/validation_rt_means.png)
 
-Mean reaction times across software tools and operating systems.
+Mean reaction times across softwares tools (PP for PsychoPy, SA for StroopApp and SL for SuperLab) under OS 7 (Windows 7) and OS 11 (Windows 11).
 
 ---
 
@@ -113,12 +113,8 @@ Mean reaction times across software tools and operating systems.
 Statistical analyses were conducted to support descriptive interpretation only.  
 They are not used to support inferential claims regarding performance differences between tools.
 
-Given the constant hardware offset and limited experimental conditions, results are interpreted descriptively.
-
 ---
 
 ## Conclusion
 
 This validation shows that StroopApp provides **stable and reliable reaction time measurements** with low variability and no missing trials under controlled conditions.
-
-The study documents timing stability rather than absolute performance and supports the suitability of StroopApp for reaction time experiments.
