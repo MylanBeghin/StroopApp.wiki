@@ -45,7 +45,7 @@ StroopApp is a modern Windows desktop application for administering Stroop tasks
 
 ## Getting Help
 
-- Check the [Usage Guide](usage.md) for step-by-step instructions and troubleshooting
+- Check the [Usage Guide](Usage) for step-by-step instructions and troubleshooting
 - Report bugs or request features via [GitHub Issues](https://github.com/MylanBeghin/StroopApp/issues)
 - Review the [CHANGELOG](../StroopApp/CHANGELOG.md) for version history
 - For any questions, feel free to contact: **mylan.bghn@gmail.com**
