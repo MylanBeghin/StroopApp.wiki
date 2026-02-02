@@ -46,7 +46,7 @@ On the configuration page:
 2. Click on a participant to select them
 3. Click **Edit** to modify or **Delete** to remove
 
-**Note**: Deleting a participant archives their data in `[ExportFolder]\Archived\[ParticipantID]\`. Data is never permanently deleted.
+**Note**: Deleting a participant archives their data in `[ExportFolder]\Archived\[ParticipantID]\`. Data is never permanently deleted by the software. The only way StroopApp can delete your data, is if you close it, and delete the files yourself !
 
 ### 4. Experiment Profile Configuration
 
