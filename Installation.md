@@ -164,5 +164,5 @@ To completely remove StroopApp:
 
 ## Next Steps
 
-- [Usage Guide](usage.md) - Learn how to use StroopApp
-- [Experiment Configuration](experiments.md) - Understand all experiment parameters and common profile templates
+- [Usage Guide](https://github.com/MylanBeghin/StroopApp/wiki/Usage) - Learn how to use StroopApp
+- [Experiment Configuration](https://github.com/MylanBeghin/StroopApp/wiki/Experiments) - Understand all experiment parameters and common profile templates
