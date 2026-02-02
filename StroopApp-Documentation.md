@@ -1,5 +1,3 @@
-﻿# StroopApp Documentation
-
 Welcome to the StroopApp documentation. This guide will help you get started with using StroopApp for your Stroop task experiments.
 
 ## Overview
