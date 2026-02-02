@@ -22,79 +22,92 @@ Each Excel file contains **one sheet** with the following columns.
 
 | Column | Type | Description | Example |
 |--------|------|-------------|---------|
-| **ParticipantId** | Integer | Participant identifier | `1` |
-| **StroopType** | String | Experiment profile name | `"Standard Stroop"` |
+| **Participant ID** | String | Participant identifier | `"12"` |
+| **Profile Name** | String | Experiment profile name | `"Basic profile"` |
 | **Block** | Integer | Block number (1-indexed) | `1` |
-| **TrialNumber** | Integer | Trial number within block | `42` |
-| **ExpectedResponse** | String | Correct answer | `"Red"` |
-| **GivenResponse** | String | Participant's actual response | `"Blue"` |
-| **IsCorrect** | Boolean | Was response correct? | `FALSE` |
-| **ReactionTime** | Integer | Response time in milliseconds | `687` |
-| **Congruence** | String | Trial type | `"Incongruent"` |
-| **VisualCueType** | String | Cue shown (if enabled) | `"Circle"` or `"Square"` or `null` |
+| **Trials** | Integer | Trial number within block | `42` |
+| **Congruence** | Boolean | Is trial congruent? | `TRUE` |
+| **Visual cue** | String | Cue shape shown (if enabled) | `"Circle"` or `"Square"` or `"null"` |
+| **Expected answer** | String | Correct answer | `"Red"` |
+| **Given answer** | String | Participant's actual response | `"Blue"` |
+| **Response validity** | Boolean | Was response correct? | `FALSE` |
+| **Response time (ms)** | Double | Response time in milliseconds | `289,1284` |
 
 ## Column Details
 
-### ParticipantId
-- Numeric identifier from participant creation
+### Participant ID
+- String identifier from participant creation
 - Used for organizing data by participant
+- Stored in folder structure: `Results/{ParticipantId}/{Date}/`
 
-### StroopType
+### Profile Name
 - Name of the experiment profile used
 - Useful when running multiple configurations
 
 ### Block
 - Block number (starts at 1)
-- Increment for each new experiment run with same participant
+- Increments for each experiment run with same participant
+- Groups trials into experimental sessions
 
-### TrialNumber
+### Trials
 - Trial number within the current block
 - Resets to 1 for each new block
+- Sequential counter for individual stimuli presentations
 
-### ExpectedResponse
+### Congruence
+- `TRUE` (or localized equivalent): Word meaning matches ink color
+- `FALSE`: Word meaning differs from ink color
+
+**Example**:
+- Word "RED" in red ink = `TRUE`
+- Word "RED" in blue ink = `FALSE`
+
+### Visual cue
+- `"Square"` (localized): Read-word task cue
+- `"Circle"` (localized): Name-color task cue
+- Empty if visual cues disabled for this profile
+
+**Translation examples**:
+- English: `"Square"`, `"Circle"`
+- French: `"Carré"`, `"Cercle"`
+
+### Expected answer
 - The correct color name for this trial
-- Based on task rules (cue type, congruence)
+- Based on task rules (cue type, congruence settings)
+- English only
 
 **Examples**:
 - Square cue + word "RED" = Expected: `"Red"` (read word)
 - Circle cue + word "RED" in blue = Expected: `"Blue"` (name color)
 
-### GivenResponse
+### Given answer
 - The key the participant actually pressed
-- Mapped to color name (e.g., "D" key = "Red")
-- Empty if no response within timeout
+- Mapped to color name (e.g., "D" key = `"Red"`)
+- Empty if no response within timeout period
 
-### IsCorrect
-- `TRUE`: Expected = Given
-- `FALSE`: Expected != Given or timeout
+### Response validity
+- `TRUE`: Expected answer matches given answer
+- `FALSE`: Expected answer differs from given answer
+- Empty/null: No response (timeout)
 
-### ReactionTime
+### Response time (ms)
 - Time in milliseconds from word appearance to key press
-- `null` if no response (timeout)
-- Measured with high precision (Stopwatch)
+- Decimal precision (e.g., `78.1295`)
+- Empty/null if no response (timeout)
+- Measured with high precision using `Stopwatch`
 
-### Congruence
-- `"Congruent"`: Word meaning matches ink color
-- `"Incongruent"`: Word meaning differs from ink color
+## File Organization
 
-**Example**:
-- Word "RED" in red ink = Congruent
-- Word "RED" in blue ink = Incongruent
+Exported files are organized in the following structure:
 
-### VisualCueType
-- `"Square"`: Read-word task
-- `"Circle"`: Name-color task
-- `null` or empty: No visual cue used
+    [ExportFolder]/
+    ├── Results/
+    │   └── [ParticipantId]/
+    │       └── [yyyy-MM-dd]/
+    │           └── [ParticipantId]_[yyyy-MM-dd_HH-mm-ss].xlsx
+    └── Archived/
 
-## Data Quality Checks
-
-### Detecting Outliers
-
-**Criteria for exclusion** (suggested):
-- RT < 200 ms (anticipatory responses)
-- Accuracy < 70% (participant not engaged)
-
-## Data Archiving
+**Example path**: `C:\Documents\Results\12\2026-02-02\12_2026-02-02_14-30-45.xlsx`
 
 ### Participant Deletion
 
@@ -103,13 +116,7 @@ When you delete a participant in StroopApp:
 - Original files are preserved
 - Not permanently deleted
 
-### Backup Recommendations
-
-1. **Daily**: Backup active `Results/` folder
-2. **Weekly**: Backup entire export directory
-3. **Post-study**: Archive to cloud (OneDrive, Google Drive, institutional storage)
-
 ## Next Steps
 
-- [Return to Usage Guide](usage.md)
-- [Advanced Configuration](experiments.md)
+- [Return to Usage Guide](https://github.com/MylanBeghin/StroopApp/wiki/Usage)
+- [Advanced Configuration](https://github.com/MylanBeghin/StroopApp/wiki/Experiments)
