@@ -1,5 +1,3 @@
-# Usage Guide
-
 This guide walks you through the basic workflow of conducting a Stroop experiment with StroopApp.
 
 ## Step-by-Step Guide
