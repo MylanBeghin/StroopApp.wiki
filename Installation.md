@@ -1,5 +1,3 @@
-﻿# Installation Guide
-
 StroopApp is designed to be easy to install and run on Windows systems with minimal setup required.
 
 ## Quick Start (Recommended)
