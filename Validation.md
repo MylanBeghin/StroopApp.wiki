@@ -1,5 +1,3 @@
-﻿# Technical Validation and Timing Accuracy
-
 ## Objective
 
 This document reports a hardware-based validation of **StroopApp** aimed at assessing the **stability and reliability** of its reaction time measurements.
