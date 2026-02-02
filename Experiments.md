@@ -1,5 +1,3 @@
-﻿# Advanced Experiment Configuration
-
 This guide provides detailed information about configuring complex Stroop experiments in StroopApp.
 
 ## Configuration Reference
