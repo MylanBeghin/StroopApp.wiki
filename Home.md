@@ -8,9 +8,9 @@ StroopApp is a modern Windows desktop application for administering Stroop tasks
 
 ## Quick Links
 
-- **[Installation Guide](Installation)** - Get StroopApp running on your system
-- **[Validation protocol](Validation)** - Test protocol to ensure StroopApp stability
-- **[Usage Guide](Usage)** - Learn the basic workflow
+- **[Installation](Installation)** - Get StroopApp running on your system
+- **[Validation](Validation)** - Test protocol to ensure StroopApp stability
+- **[Usage](Usage)** - Learn the basic workflow
 - **[Experiment Configuration](Experiments)** - Configure your Stroop tasks
 - **[Data Output](Data-Output)** - Understand your results
 
