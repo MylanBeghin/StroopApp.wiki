@@ -31,7 +31,7 @@ Upon detecting a luminance change above a fixed threshold, the Arduino waited **
 
 The photoresistor was positioned directly over the visual marker to ensure identical detection conditions across trials and software tools.
 
-![Hardware-based validation setup](../../StroopApp/Resources/Images/hardware_validation_setup.png)
+![Hardware-based validation setup](https://github.com/MylanBeghin/StroopApp/blob/3a472441ff62d23c5b5413b58874f2288a34bea0/StroopApp/Resources/Images/hardware_validation_setup.png)
 
 *Hardware-based timing validation setup (photoresistor and Arduino).*
 
@@ -93,7 +93,7 @@ Observed variability is consistent with half a refresh cycle on a 60 Hz display,
 
 ## Response time distributions
 
-![Response time distributions on Windows 7](../StroopApp/Resources/Images/validation_rt_distributions_win7_win11.png)
+![Response time distributions on Windows 7](https://github.com/MylanBeghin/StroopApp/blob/3a472441ff62d23c5b5413b58874f2288a34bea0/StroopApp/Resources/Images/validation_rt_distributions_win7_win11.png)
 
 
 Response time distributions across softwares tools (PP for PsychoPy, SA for StroopApp and SL for SuperLab) under OS 7 (Windows 7) and OS 11 (Windows 11).
@@ -102,7 +102,7 @@ Response time distributions across softwares tools (PP for PsychoPy, SA for Stro
 
 ## Mean response times
 
-![Mean response times across applications and operating systems](../StroopApp/Resources/Images/validation_rt_means.png)
+![Mean response times across applications and operating systems](https://github.com/MylanBeghin/StroopApp/blob/3a472441ff62d23c5b5413b58874f2288a34bea0/StroopApp/Resources/Images/validation_rt_means.png)
 
 Mean reaction times across softwares tools (PP for PsychoPy, SA for StroopApp and SL for SuperLab) under OS 7 (Windows 7) and OS 11 (Windows 11).
 
