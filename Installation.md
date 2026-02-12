@@ -14,7 +14,7 @@ StroopApp is designed to be easy to install and run on Windows systems with mini
 ## System Requirements
 
 ### Minimum Requirements
-- **OS**: Windows 7 or later (tested on Windows 7, 10, and 11)
+- **OS**: Windows 7 or later (tested on Windows 7 and 11)
 - **RAM**: 512 MB available memory
 - **CPU**: Any modern processor (2015+)
 - **Disk Space**: 200 MB for the application
