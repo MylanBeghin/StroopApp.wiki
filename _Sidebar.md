@@ -13,7 +13,6 @@
 - [[Validation]]
 
 ### 📖 Resources
-- [[CHANGELOG]]
 - [GitHub Issues](https://github.com/MylanBeghin/StroopApp/issues)
 
 ### 📞 Contact
